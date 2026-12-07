@@ -1,16 +1,27 @@
-## Hi there 👋
+# Eastern Echoes
 
-<!--
-**eastern-echoes/eastern-echoes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Chinese ghost stories, retold in 18 languages.**
 
-Here are some ideas to get you started:
+A curated collection of classical Chinese supernatural tales (Liaozhai zhi) retold
+as original short fiction and published across 18 languages: English, Chinese,
+Spanish, French, German, Japanese, Portuguese, Italian, Russian, Korean, Arabic,
+Hebrew, Turkish, Hindi, Indonesian, Vietnamese, Thai, Dutch and Polish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Read the stories
+
+**→ https://jadekoi.com/**
+
+Every tale is available on the site in your own language. Highlights:
+
+- [The Lantern That Waited](https://jadekoi.com/stories/the-lantern-that-waited/)
+- [The Woman at the Window](https://jadekoi.com/stories/the-woman-at-the-window/)
+- [Twelve Animals, One Calendar](https://jadekoi.com/stories/twelve-animals-one-calendar/)
+- [The Coin in the Floorboard](https://jadekoi.com/stories/the-coin-in-the-floorboard/)
+
+## About
+
+All stories on Eastern Echoes are original retellings of public-domain classical
+Chinese literature. The site also publishes a [privacy policy](https://jadekoi.com/privacy/)
+and machine-readable [RSS feeds](https://jadekoi.com/feed.xml) for every language.
+
+Main site: **https://jadekoi.com/**
